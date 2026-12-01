@@ -33,6 +33,7 @@ const noSchoolDates = new Set([
 
     // January 2027
     "2027-01-01",
+    "2027-01-04",
     "2027-01-18",
 
     // February 2027
@@ -51,7 +52,8 @@ const noSchoolDates = new Set([
     "2027-04-19",
 
     // May 2027
-    "2027-05-10"
+    "2027-05-10",
+    "2027-05-17"
 ]);
 
 
